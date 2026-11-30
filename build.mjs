@@ -38,4 +38,6 @@ writeFileSync('privacy.html', page('Privacy policy', priv))
 writeFileSync('terms.html', page('Terms of service', inner('terms').replace('Files are not scanned and may be unsafe', 'The bot\'s file scan is a best-effort check, not a guarantee. Files may be unsafe')))
 writeFileSync('index.html', page('sources.gg', `<p>sources.gg is a Discord server where people share code with each other: Luau scripts, Roblox UIs and tools. Invite: <a href="https://discord.gg/sourcesgg">discord.gg/sourcesgg</a>.</p>
 <p>The server's bot mirrors its forum channels to a website, scans files on request with <code>/analyze</code>, and enforces an image-only rule in one channel.</p>
+<p>Example: the bot's reply to <code>/analyze</code> under a message with an attachment.</p>
+<p><img src="screens/analyze-reply.png" alt="The bot's /analyze reply under a message with an attachment" style="max-width:100%"></p>
 <p>Read the <a href="privacy.html">privacy policy</a> and the <a href="terms.html">terms of service</a>.</p>`))
